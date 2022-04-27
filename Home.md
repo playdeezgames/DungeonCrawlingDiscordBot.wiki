@@ -1,5 +1,5 @@
-* [about](commands/about.md) : tells you about this game
-* [around](commands/around.md) : turn around
+* [about](./commands/about.md) : tells you about this game
+* [around](./commands/around.md) : turn around
 * [characters](commands/characters.md) : shows list of characters
 * [create](commands/create.md) : creates something
 * [delete](commands/delete.md) : deletes something
