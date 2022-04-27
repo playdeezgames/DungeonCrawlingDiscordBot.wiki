@@ -1,6 +1,6 @@
 # Commands
 
-* about : tells you about this game
+* [about](commands/about) : tells you about this game
 * around : turn around
 * characters : shows list of characters
 * create : creates something(use `help create` for more)
