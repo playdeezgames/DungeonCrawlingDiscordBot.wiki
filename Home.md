@@ -9,7 +9,7 @@
 * [enter](enter) : causes yer current character to enter the dungeon
 * [equip](equip) : causes yer current 
 * [fight](fight) : fights yer enemies!
-* [ground](ground) : lists items (if any) on the ground near you
+* [ground](ground) : lists items (if any) on the ground near yer current character
 * [help](help) : <== you are here
 * [inventory](inventory) : lists items in yer current character's inventory
 * [left](left) : turn left
@@ -20,5 +20,5 @@
 * [status](status) : shows current character's status
 * [switch](switch) : switches something
 * [take](take) : yer current character picks up all of the items from the ground
-* [use](use) : yer current character uses an item"
+* [use](use) : yer current character uses an item
 
