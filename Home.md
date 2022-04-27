@@ -18,7 +18,7 @@
 * [rest](commands/rest) : recover energy
 * [right](commands/right) : turn right
 * [status](commands/status) : shows current character's status
-* [switch](commands/switch) character (name) : switches yer active character
+* [switch](commands/switch) : switches something
 * [take](commands/take) : yer current character picks up all of the items from the ground
 * [use](commands/use) : yer current character uses an item"
 
