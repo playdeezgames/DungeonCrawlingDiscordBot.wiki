@@ -1,5 +1,3 @@
-# Commands
-
 * [about](commands/about) : tells you about this game
 * [around](commands/around) : turn around
 * [characters](commands/characters) : shows list of characters
