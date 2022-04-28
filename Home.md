@@ -20,5 +20,6 @@
 * [status](status) : shows current character's status
 * [switch](switch) : switches something
 * [take](take) : picks up all items from the ground
+* [unequip](UnequipCommand) : unequips items
 * [use](use) : yer current character uses an item
 
