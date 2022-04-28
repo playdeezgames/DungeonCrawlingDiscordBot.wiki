@@ -1,5 +1,5 @@
 # unequip
 
-usage ```unequip (equip slot)```
+usage ```unequip (item name)```
 
-Take the item in the named equip slot and returns it to yer character's inventory.
+Take the equipped named item and returns it to yer character's inventory.
