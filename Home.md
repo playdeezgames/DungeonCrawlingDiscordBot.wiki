@@ -1,8 +1,8 @@
-* [about](about) : tells you about this game
-* [around](around) : turn around
-* [characters](characters) : shows list of characters
-* [create](create) : creates something
-* [delete](delete) : deletes something
+* [about](AboutCommand) : tells you about this game
+* [around](AroundCommand) : turn around
+* [characters](CharactersCommand) : shows list of characters
+* [create](CreateCommand) : creates something
+* [delete](DeleteCommand) : deletes something
 * [drop](drop) : drops an item from yer current charactor to the ground
 * [dungeons](dungeons) : shows list of dungeons
 * [enemies](enemies) : shows a list of enemies faced by the current character
