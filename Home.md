@@ -8,6 +8,7 @@
 * [enemies](enemies) : shows a list of enemies faced by the current character
 * [enter](enter) : causes yer current character to enter the dungeon
 * [equip](equip) : causes yer current character to equip an item
+* [features](FeaturesCommand) : shows the features in the current character's current location
 * [fight](fight) : fights yer enemies!
 * [ground](ground) : lists items (if any) on the ground near yer current character
 * [help](help) : <== you are here
