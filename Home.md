@@ -17,6 +17,7 @@
 * [move](move) : move ahead
 * [rest](rest) : recover energy
 * [right](right) : turn right
+* [run](RunCommand) : run (from a fight)
 * [status](status) : shows current character's status
 * [switch](switch) : switches something
 * [take](take) : picks up all items from the ground
