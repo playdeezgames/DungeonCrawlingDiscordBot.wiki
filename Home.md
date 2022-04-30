@@ -1,5 +1,6 @@
 * [about](AboutCommand) : tells you about this game
 * [around](AroundCommand) : turn around
+* [bribe](BribeCommand) : bribes an enemy
 * [characters](CharactersCommand) : shows list of characters
 * [create](CreateCommand) : creates something
 * [delete](DeleteCommand) : deletes something
