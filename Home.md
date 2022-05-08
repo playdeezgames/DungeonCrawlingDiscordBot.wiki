@@ -20,6 +20,7 @@
 * [rest](RestCommand) : recover energy
 * [right](RightCommand) : turn right
 * [run](RunCommand) : run (from a fight)
+* [start](StartCommand) : creates a character and spawns them into the overworld
 * [status](StatusCommand) : shows current character's status
 * [switch](SwitchCommand) : switches something
 * [take](TakeCommand) : picks up all items from the ground
