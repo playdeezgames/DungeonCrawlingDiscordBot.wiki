@@ -1,5 +1,5 @@
 # enter
 
-usage: ```enter (dungeon name)```
+usage: ```enter```
 
-Enters the named dungeon with the current character.
+Enters the currently present dungeon.
