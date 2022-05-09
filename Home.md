@@ -30,6 +30,7 @@ Other common commands are ```fight```, ```take```, ```ground```, ```inventory```
 * [move](MoveCommand) : move ahead
 * [rest](RestCommand) : recover energy
 * [right](RightCommand) : turn right
+* [rip](RipCommand) : displays a list of the fallen
 * [run](RunCommand) : run (from a fight)
 * [start](StartCommand) : creates a character and spawns them into the overworld
 * [status](StatusCommand) : shows current character's status
