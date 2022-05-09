@@ -1,11 +1,7 @@
 * [about](AboutCommand) : tells you about this game
 * [around](AroundCommand) : turn around
 * [bribe](BribeCommand) : bribes an enemy
-* [characters](CharactersCommand) : shows list of characters
-* [create](CreateCommand) : creates something
-* [delete](DeleteCommand) : deletes something
 * [drop](DropCommand) : drops an item from yer current charactor to the ground
-* [dungeons](DungeonsCommand) : shows list of dungeons
 * [enemies](EnemiesCommand) : shows a list of enemies faced by the current character
 * [enter](EnterCommand) : causes yer current character to enter the dungeon
 * [equip](EquipCommand) : causes yer current character to equip an item
@@ -22,7 +18,6 @@
 * [run](RunCommand) : run (from a fight)
 * [start](StartCommand) : creates a character and spawns them into the overworld
 * [status](StatusCommand) : shows current character's status
-* [switch](SwitchCommand) : switches something
 * [take](TakeCommand) : picks up all items from the ground
 * [unequip](UnequipCommand) : unequips items
 * [use](UseCommand) : yer current character uses an item
