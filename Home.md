@@ -17,6 +17,7 @@ Other common commands are ```fight```, ```take```, ```ground```, ```inventory```
 * [around](AroundCommand) : turn around
 * [bribe](BribeCommand) : bribes an enemy
 * [buy](BuyCommand) : buys items from a shoppe
+* [credit](CreditCommand) : shows the character's credit balance for the current shoppe
 * [drop](DropCommand) : drops an item from yer current charactor to the ground
 * [enemies](EnemiesCommand) : shows a list of enemies faced by the current character
 * [enter](EnterCommand) : causes yer current character to enter the dungeon
