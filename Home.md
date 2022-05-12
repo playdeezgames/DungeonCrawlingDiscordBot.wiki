@@ -32,6 +32,7 @@ Other common commands are ```fight```, ```take```, ```ground```, ```inventory```
 * [move](MoveCommand) : move ahead
 * [offers](OffersCommand) : lists the offers for the current character to sell items to the shoppe
 * [prices](PricesCommand) : list the prices for the current character to buy items from the shoppe
+* [rename](RenameCommand) : renames the current character
 * [rest](RestCommand) : recover energy
 * [right](RightCommand) : turn right
 * [rip](RipCommand) : displays a list of the fallen
