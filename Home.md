@@ -28,6 +28,7 @@ Other common commands are ```fight```, ```take```, ```ground```, ```inventory```
 * [left](LeftCommand) : turn left
 * [look](LookCommand) : shows the current POV for the current character
 * [move](MoveCommand) : move ahead
+* [quest](QuestCommand) : view current/available quest
 * [rest](RestCommand) : recover energy
 * [right](RightCommand) : turn right
 * [rip](RipCommand) : displays a list of the fallen
