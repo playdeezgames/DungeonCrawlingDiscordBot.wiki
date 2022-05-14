@@ -14,6 +14,7 @@ Other common commands are ```fight```, ```take```, ```ground```, ```inventory```
 # All Commands
 
 * [about](AboutCommand) : tells you about this game
+* [accept](AcceptCommand) : accepts a quest from a quest givertouch 
 * [around](AroundCommand) : turn around
 * [bribe](BribeCommand) : bribes an enemy
 * [buy](BuyCommand) : buys items from a shoppe
