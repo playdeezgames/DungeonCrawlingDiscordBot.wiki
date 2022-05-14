@@ -16,6 +16,8 @@ Other common commands are ```fight```, ```take```, ```ground```, ```inventory```
 * [about](AboutCommand) : tells you about this game
 * [around](AroundCommand) : turn around
 * [bribe](BribeCommand) : bribes an enemy
+* [buy](BuyCommand) : buys items from a shoppe
+* [credit](CreditCommand) : shows the character's credit balance for the current shoppe
 * [drop](DropCommand) : drops an item from yer current charactor to the ground
 * [enemies](EnemiesCommand) : shows a list of enemies faced by the current character
 * [enter](EnterCommand) : causes yer current character to enter the dungeon
@@ -28,11 +30,15 @@ Other common commands are ```fight```, ```take```, ```ground```, ```inventory```
 * [left](LeftCommand) : turn left
 * [look](LookCommand) : shows the current POV for the current character
 * [move](MoveCommand) : move ahead
+* [offers](OffersCommand) : lists the offers for the current character to sell items to the shoppe
+* [prices](PricesCommand) : list the prices for the current character to buy items from the shoppe
 * [quest](QuestCommand) : view current/available quest
+* [rename](RenameCommand) : renames the current character
 * [rest](RestCommand) : recover energy
 * [right](RightCommand) : turn right
 * [rip](RipCommand) : displays a list of the fallen
 * [run](RunCommand) : run (from a fight)
+* [sell](SellCommand) : sells items to a shoppe
 * [start](StartCommand) : creates a character and spawns them into the overworld
 * [status](StatusCommand) : shows current character's status
 * [take](TakeCommand) : picks up all items from the ground
