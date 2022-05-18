@@ -21,9 +21,11 @@ Other common commands are ```fight```, ```take```, ```ground```, ```inventory```
 * [credit](CreditCommand) : shows the character's credit balance for the current shoppe
 * [deliver](DeliverCommand) : delivers the quest items to the quest giver
 * [drop](DropCommand) : drops an item from yer current charactor to the ground
+* [encumbrance](EncumbranceCommand) : lists how items affect yer current encumbrance
 * [enemies](EnemiesCommand) : shows a list of enemies faced by the current character
 * [enter](EnterCommand) : causes yer current character to enter the dungeon
 * [equip](EquipCommand) : causes yer current character to equip an item
+* [equipment](EquipmentCommand) : shows currently equipped items
 * [features](FeaturesCommand) : shows the features in the current character's current location
 * [fight](FightCommand) : fights yer enemies!
 * [ground](GroundCommand) : lists items (if any) on the ground near yer current character
