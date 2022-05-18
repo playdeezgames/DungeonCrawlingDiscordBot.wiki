@@ -14,10 +14,12 @@ Other common commands are ```fight```, ```take```, ```ground```, ```inventory```
 # All Commands
 
 * [about](AboutCommand) : tells you about this game
+* [accept](AcceptCommand) : accepts a quest from a quest givertouch 
 * [around](AroundCommand) : turn around
 * [bribe](BribeCommand) : bribes an enemy
 * [buy](BuyCommand) : buys items from a shoppe
 * [credit](CreditCommand) : shows the character's credit balance for the current shoppe
+* [deliver](DeliverCommand) : delivers the quest items to the quest giver
 * [drop](DropCommand) : drops an item from yer current charactor to the ground
 * [enemies](EnemiesCommand) : shows a list of enemies faced by the current character
 * [enter](EnterCommand) : causes yer current character to enter the dungeon
@@ -32,6 +34,7 @@ Other common commands are ```fight```, ```take```, ```ground```, ```inventory```
 * [move](MoveCommand) : move ahead
 * [offers](OffersCommand) : lists the offers for the current character to sell items to the shoppe
 * [prices](PricesCommand) : list the prices for the current character to buy items from the shoppe
+* [quest](QuestCommand) : view current/available quest
 * [rename](RenameCommand) : renames the current character
 * [rest](RestCommand) : recover energy
 * [right](RightCommand) : turn right
