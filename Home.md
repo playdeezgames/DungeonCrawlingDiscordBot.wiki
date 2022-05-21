@@ -24,6 +24,7 @@ Other common commands are ```fight```, ```take```, ```ground```, ```inventory```
 * [enemies](EnemiesCommand) : shows a list of enemies faced by the current character
 * [enter](EnterCommand) : causes yer current character to enter the dungeon
 * [equip](EquipCommand) : causes yer current character to equip an item
+* [exit](ExitCommand) : exits a dungeon/shoppe/etc
 * [features](FeaturesCommand) : shows the features in the current character's current location
 * [fight](FightCommand) : fights yer enemies!
 * [ground](GroundCommand) : lists items (if any) on the ground near yer current character
