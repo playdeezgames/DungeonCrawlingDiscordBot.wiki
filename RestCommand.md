@@ -1,6 +1,8 @@
 # rest
 
-usage: ```rest```
+Usage: ```rest```
+
+Alias: ```z```, ```zz```, ```zzz```
 
 ## During Combat
 

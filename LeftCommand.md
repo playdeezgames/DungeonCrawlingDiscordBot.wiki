@@ -1,6 +1,8 @@
 # left
 
-usage: ```left```
+Usage: ```left```
+
+Alias: ```l```
 
 Yer current character turns left.
 

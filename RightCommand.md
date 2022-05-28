@@ -1,6 +1,8 @@
 # right
 
-usage: ```right```
+Usage: ```right```
+
+Alias: ```r```
 
 Turns yer current character right.
 

@@ -1,6 +1,8 @@
 # around
 
-usage: ```around```
+Usage: ```around```
+
+Alias: ```a```
 
 Yer current character turns around.
 
