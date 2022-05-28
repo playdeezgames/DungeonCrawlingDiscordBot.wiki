@@ -17,6 +17,7 @@
 * [fight](FightCommand) : fights yer enemies!
 * [ground](GroundCommand) : lists items (if any) on the ground near yer current character
 * [help](HelpCommand) : <== you are here
+* [incentives](IncentivesCommand) : lists the incentives that you currently have
 * [inventory](InventoryCommand) : lists items in yer current character's inventory
 * [left](LeftCommand) : turn left
 * [look](LookCommand) : shows the current POV for the current character
