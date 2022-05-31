@@ -15,6 +15,7 @@
 * [equipment](EquipmentCommand) : shows currently equipped items
 * [features](FeaturesCommand) : shows the features in the current character's current location
 * [fight](FightCommand) : fights yer enemies!
+* [forage](ForageCommand) : forages for stuff.
 * [ground](GroundCommand) : lists items (if any) on the ground near yer current character
 * [help](HelpCommand) : <== you are here
 * [incentives](IncentivesCommand) : lists the incentives that you currently have
