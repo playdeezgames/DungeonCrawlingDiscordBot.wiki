@@ -5,6 +5,7 @@
 * [around](AroundCommand) : turn around
 * [bribe](BribeCommand) : bribes an enemy
 * [buy](BuyCommand) : buys items from a shoppe
+* [craft](CraftCommand) : craft stuff from other stuff
 * [credit](CreditCommand) : shows the character's credit balance for the current shoppe
 * [deliver](DeliverCommand) : delivers the quest items to the quest giver
 * [drop](DropCommand) : drops an item from yer current charactor to the ground
